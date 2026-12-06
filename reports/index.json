@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261205-232050-lbcj",
+      "title": "Draken Krüger",
+      "commanders": [
+        "Draken Krüger"
+      ],
+      "guild": {
+        "id": "3CF2C8C7-7F34-EA11-81AB-B972029346A8",
+        "name": "Abyss Rebels",
+        "tag": "ARS"
+      },
+      "dateStart": "2026-12-06T02:20:50.000Z",
+      "dateEnd": "2026-12-06T02:51:39.939Z",
+      "dateLabel": "5/12/2026, 23:20:50 - 5/12/2026, 23:51:39",
+      "url": "https://Oveja03.github.io/WvWLogs/?report=20261205-232050-lbcj",
+      "publishedBy": "Oveja03",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 48,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 40
+      }
+    },
     {
       "id": "20261123-233057-5s9v",
       "title": "Oveja Nuclear",
