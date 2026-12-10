@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261209-232213-90qf",
+      "title": "Draken Krüger",
+      "commanders": [
+        "Draken Krüger"
+      ],
+      "guild": {
+        "id": "3CF2C8C7-7F34-EA11-81AB-B972029346A8",
+        "name": "Abyss Rebels",
+        "tag": "ARS"
+      },
+      "dateStart": "2026-12-10T02:22:13.000Z",
+      "dateEnd": "2026-12-10T02:57:29.067Z",
+      "dateLabel": "9/12/2026, 23:22:13 - 9/12/2026, 23:57:29",
+      "url": "https://Oveja03.github.io/WvWLogs/?report=20261209-232213-90qf",
+      "publishedBy": "Oveja03",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 50,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 39
+      }
+    },
+    {
       "id": "20261205-232050-h4si",
       "title": "Draken Krüger",
       "commanders": [
