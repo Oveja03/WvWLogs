@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-232558-cxfo",
+      "title": "Sëxecutive",
+      "commanders": [
+        "Sëxecutive"
+      ],
+      "guild": {
+        "id": "3CF2C8C7-7F34-EA11-81AB-B972029346A8",
+        "name": "Abyss Rebels",
+        "tag": "ARS"
+      },
+      "dateStart": "2026-12-20T02:25:58.000Z",
+      "dateEnd": "2026-12-20T02:54:20.946Z",
+      "dateLabel": "19/12/2026, 23:25:58 - 19/12/2026, 23:54:20",
+      "url": "https://Oveja03.github.io/WvWLogs/?report=20261219-232558-cxfo",
+      "publishedBy": "Oveja03",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 38,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20261216-233020-7475",
       "title": "Draken Krüger",
       "commanders": [
