@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261220-224636-0ear",
+      "title": "Stalldrix",
+      "commanders": [
+        "Stalldrix"
+      ],
+      "guild": {
+        "id": "3CF2C8C7-7F34-EA11-81AB-B972029346A8",
+        "name": "Abyss Rebels",
+        "tag": "ARS"
+      },
+      "dateStart": "2026-12-21T01:46:36.000Z",
+      "dateEnd": "2026-12-21T02:43:25.623Z",
+      "dateLabel": "20/12/2026, 22:46:36 - 20/12/2026, 23:43:25",
+      "url": "https://Oveja03.github.io/WvWLogs/?report=20261220-224636-0ear",
+      "publishedBy": "Oveja03",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 26,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261219-232558-cxfo",
       "title": "Sëxecutive",
       "commanders": [
