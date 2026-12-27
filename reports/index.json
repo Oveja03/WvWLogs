@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261226-224517-za0k",
+      "title": "Stalldrix",
+      "commanders": [
+        "Stalldrix"
+      ],
+      "guild": {
+        "id": "3CF2C8C7-7F34-EA11-81AB-B972029346A8",
+        "name": "Abyss Rebels",
+        "tag": "ARS"
+      },
+      "dateStart": "2026-12-27T01:45:17.000Z",
+      "dateEnd": "2026-12-27T02:57:52.893Z",
+      "dateLabel": "26/12/2026, 22:45:17 - 26/12/2026, 23:57:52",
+      "url": "https://Oveja03.github.io/WvWLogs/?report=20261226-224517-za0k",
+      "publishedBy": "Oveja03",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 13,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 13,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 19
+      }
+    },
     {
       "id": "20261221-231805-mq7x",
       "title": "Draken Krüger",
